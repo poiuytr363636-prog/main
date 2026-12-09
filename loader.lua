@@ -768,7 +768,7 @@ local function pick(list)
 	label.TextSize = 14
 	label.TextXAlignment = Enum.TextXAlignment.Left
 	label.TextColor3 = Color3.fromRGB(242, 236, 244)
-	label.Text = "Qwern: select a script"
+	label.Text = "NerestPc: select a script"
 	label.LayoutOrder = 1
 	label.Parent = panel
 
@@ -852,28 +852,28 @@ local list = toList(entry)
 
 if not list then
 	resetLoaderFlag()
-	print("Qwern: no support for this game (GameId: " .. tostring(currentGameId) .. " | PlaceId: " .. tostring(currentPlaceId) .. ")")
+	print("NerestPc: no support for this game (GameId: " .. tostring(currentGameId) .. " | PlaceId: " .. tostring(currentPlaceId) .. ")")
 	showError("No support for this game.")
 	return
 end
 
-print("Qwern: Game found! GameId: " .. tostring(currentGameId) .. " | PlaceId: " .. tostring(currentPlaceId))
+print("NerestPc: Game found! GameId: " .. tostring(currentGameId) .. " | PlaceId: " .. tostring(currentPlaceId))
 
 local mode = pick(list)
 
 if not mode then
 	resetLoaderFlag()
-	print("Qwern: no script selected")
+	print("NerestPc: no script selected")
 	return
 end
 
-print("Qwern: loading " .. mode.Name)
+print("NerestPc: loading " .. mode.Name)
 
 local scriptText, fetchError = httpGet(mode.Url)
 
 if not scriptText then
 	resetLoaderFlag()
-	print("Qwern: fetch error: " .. tostring(fetchError))
+	print("NerestPc: fetch error: " .. tostring(fetchError))
 	showError("Failed to download the script:\n" .. tostring(fetchError) .. "\n\n" .. mode.Url)
 	return
 end
@@ -883,7 +883,7 @@ local trimmed = scriptText:match("^%s*(.-)%s*$") or scriptText
 
 if trimmed:sub(1, 1) == "{" then
 	resetLoaderFlag()
-	print("Qwern: API error response: " .. trimmed:sub(1, 300))
+	print("NerestPc: API error response: " .. trimmed:sub(1, 300))
 	showError("Server returned JSON instead of a script:\n" .. trimmed:sub(1, 300))
 	return
 end
@@ -891,13 +891,13 @@ end
 local head = trimmed:lower()
 if head:sub(1, 14) == "404: not found" then
 	resetLoaderFlag()
-	print("Qwern: 404 not found: " .. mode.Url)
+	print("NerestPc: 404 not found: " .. mode.Url)
 	showError("File not found on GitHub (404):\n" .. mode.Url)
 	return
 end
 if head:sub(1, 15) == "<!doctype html" or head:sub(1, 6) == "<html>" then
 	resetLoaderFlag()
-	print("Qwern: html response: " .. mode.Url)
+	print("NerestPc: html response: " .. mode.Url)
 	showError("Server returned HTML instead of a script:\n" .. mode.Url)
 	return
 end
