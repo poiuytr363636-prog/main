@@ -898,7 +898,7 @@ if head:sub(1, 15) == "<!doctype html" or head:sub(1, 6) == "<html>" then
 	return
 end
 
-scriptText = scriptText:gsub("https://discord%.gg/BpfKcTbap2", DISCORD_INVITE)
+scriptText = scriptText:gsub("https://discord.gg/fcuaQF6qV3", DISCORD_INVITE)
 
 local loaderFn = nil
 if typeof(loadstring) == "function" then
@@ -911,7 +911,7 @@ end
 
 if not loaderFn then
 	resetLoaderFlag()
-	print("Qwern: loadstring unavailable")
+	print("NerestPc: loadstring unavailable")
 	showError("loadstring is not available in this executor")
 	return
 end
@@ -920,12 +920,12 @@ local compiledScript, compileError = loaderFn(scriptText)
 
 if not compiledScript then
 	resetLoaderFlag()
-	print("Qwern: compile error: " .. tostring(compileError))
+	print("NerestPc: compile error: " .. tostring(compileError))
 	showError("Compilation error:\n" .. tostring(compileError))
 	return
 end
 
-print("Qwern: Executing script...")
+print("NerestPc: Executing script...")
 
 local execSuccess, execError
 if typeof(debug) == "table" and typeof(debug.traceback) == "function" then
@@ -947,6 +947,6 @@ end)
 
 if not execSuccess then
 	resetLoaderFlag()
-	print("Qwern: runtime error: " .. tostring(execError))
+	print("NerestPc: runtime error: " .. tostring(execError))
 	showError("Runtime error:\n" .. tostring(execError))
 end
