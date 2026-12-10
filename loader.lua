@@ -38,7 +38,8 @@ do
 end
 
 local GamesHub = {
-	[90568084448279] = "https://raw.githubusercontent.com/poiuytr363636-prog/Scripts/refs/heads/main/Fps%20%5BOne%20Tap%5D.lua",
+	[90568084448279] = "https://raw.githubusercontent.com/poiuytr363636-prog/Scripts/refs/heads/main/Fps%20%5BOne%20Tap%5D.lua", -- Fps [One Tap]
+	[72746154142907] = "https://raw.githubusercontent.com/poiuytr363636-prog/Scripts/refs/heads/main/RO%20CAM.lua", --RO CAM
 }
 
 local DISCORD_INVITE = "https://discord.gg/eSzBJJXqCJ"
@@ -521,7 +522,7 @@ task.spawn(function()
 	while not promoStopped do
 		local ok, shown = pcall(showPromoToast)
 		if not ok then
-			warn("[Qwern] Discord toast error: " .. tostring(shown))
+			warn("[NerestPc] Discord toast error: " .. tostring(shown))
 		end
 		shown = ok and shown
 		if not shown then
@@ -582,7 +583,7 @@ local function getHolder()
 end
 
 local function showError(text)
-	warn("[Qwern] " .. tostring(text))
+	warn("[NerestPc] " .. tostring(text))
 
 	local holder = getHolder()
 	if not holder then
@@ -628,7 +629,7 @@ local function showError(text)
 	title.TextSize = 14
 	title.TextXAlignment = Enum.TextXAlignment.Left
 	title.TextColor3 = Color3.fromRGB(255, 120, 130)
-	title.Text = "[Qwern] error"
+	title.Text = "[NerestPc] "
 	title.LayoutOrder = 1
 	title.Parent = panel
 
