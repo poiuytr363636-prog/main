@@ -38,7 +38,7 @@ do
 end
 
 local GamesHub = {
-	[90568084448279] = "https://raw.githubusercontent.com/poiuytr363636-prog/Scripts/refs/heads/main/word%20game.lua",
+	[90568084448279] = "https://raw.githubusercontent.com/poiuytr363636-prog/Scripts/refs/heads/main/Fps%20%5BOne%20Tap%5D.lua",
 }
 
 local DISCORD_INVITE = "https://discord.gg/eSzBJJXqCJ"
