@@ -38,7 +38,7 @@ do
 end
 
 local GamesHub = {
-	[90568084448279] = "https://raw.githubusercontent.com/poiuytr363636-prog/Scripts/refs/heads/main/Fps%20%5BOne%20Tap%5D.lua", -- Fps [One Tap]
+	[286090429] = "https://raw.soteria.rip/6ccc1ffd566873a8ca14f96a54dec956", -- Fps [One Tap]
 	[72746154142907] = "https://raw.githubusercontent.com/poiuytr363636-prog/Scripts/refs/heads/main/RO%20CAM.lua", --RO CAM
 }
 
