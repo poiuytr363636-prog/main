@@ -41,7 +41,7 @@ local GamesHub = {
 	[72746154142907] = "https://raw.githubusercontent.com/poiuytr363636-prog/Scripts/refs/heads/main/RO%20CAM.lua", --RO CAM
 }
 
-local DISCORD_INVITE = "https://discord.gg/eSzBJJXqCJ"
+local DISCORD_INVITE = "https://discord.gg/EjgsNR2jeb"
 local PROMO_INTERVAL = 30 * 60
 local PROMO_VISIBLE_TIME = 25
 local PROMO_STRINGS = {
