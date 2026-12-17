@@ -900,7 +900,7 @@ if head:sub(1, 15) == "<!doctype html" or head:sub(1, 6) == "<html>" then
 	return
 end
 
-scriptText = scriptText:gsub("https://discord.gg/fcuaQF6qV3", DISCORD_INVITE)
+scriptText = scriptText:gsub("https://discord.gg/EjgsNR2jeb", DISCORD_INVITE)
 
 local loaderFn = nil
 if typeof(loadstring) == "function" then
