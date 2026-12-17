@@ -40,6 +40,7 @@ end
 local GamesHub = {
 	[72746154142907] = "https://raw.soteria.rip/a928b2ba39460d7c9eea1516bd6b5295", --RO CAM
     [101277003916102] = "https://raw.soteria.rip/93f1005ed437793120cb7864fa54349a", --ragdoll
+    [286090429] = "https://raw.soteria.rip/6ccc1ffd566873a8ca14f96a54dec956", --arsenal
 }
 
 local DISCORD_INVITE = "https://discord.gg/EjgsNR2jeb"
